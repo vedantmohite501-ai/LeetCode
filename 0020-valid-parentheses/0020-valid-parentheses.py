@@ -3,7 +3,7 @@ class Solution:
         n=len(s)
         if n%2==1:
             return False
-        st=[]    
+        str=[]    
 
         for ch in list(s):
             if ch=='(' or ch=='{' or ch=='[':
@@ -19,4 +19,4 @@ class Solution:
                 elif ch==']' and top!='[':
                     return False
 
-        return len(st)==0                
+        return len(str)==0                
